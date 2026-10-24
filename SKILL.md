@@ -1,6 +1,6 @@
 ---
 name: xxd-panel-309
-description: "Create XXD Panel 309 raster artwork: a faithful photograph paired with one small conceptual emblem, a single semantic twist and one unified handmade material. Accepts one image or a directory batch and supports top-bottom, left-right, design-only and four-device wallpaper outputs; multiple ratios or exact sizes; prompt-generated, user-exact or text-free typography. Use whenever the user invokes xxd-panel-309 or asks for this 概念小标 style."
+description: "XXD Panel 309｜Concept Mini Mark: keeps the photo and turns its subject into one small conceptual emblem with a visual pun — the most recognisable shape is kept almost unchanged, then one small action, element or relationship is added so the familiar thing gains a new meaning on second look. Clean outlines, few shapes, clear proportions, slight handmade imperfection, and one consistent tactile material chosen for the theme (embroidery, fabric, paper, print or clay); a restrained palette with one main colour from the photo, wide whitespace, and at most a short word, tiny note or art number in a small modern editorial type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-309 or asks for a witty conceptual logo, visual pun emblem or minimal clever mark from a photo."
 ---
 
 # XXD Panel 309

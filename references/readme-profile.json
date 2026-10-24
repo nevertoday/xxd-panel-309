@@ -1,0 +1,84 @@
+{
+  "skill_description": "XXD Panel 309｜Concept Mini Mark: keeps the photo and turns its subject into one small conceptual emblem with a visual pun — the most recognisable shape is kept almost unchanged, then one small action, element or relationship is added so the familiar thing gains a new meaning on second look. Clean outlines, few shapes, clear proportions, slight handmade imperfection, and one consistent tactile material chosen for the theme (embroidery, fabric, paper, print or clay); a restrained palette with one main colour from the photo, wide whitespace, and at most a short word, tiny note or art number in a small modern editorial type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-309 or asks for a witty conceptual logo, visual pun emblem or minimal clever mark from a photo.",
+  "short_description": "概念小标：把照片主体收成一枚只改一处、带视觉双关和语义反差的概念小徽章",
+  "zh-CN": {
+    "name": "概念小标",
+    "tagline": "保留原照片，把主体收成一枚只动一处、第二眼才看出新意思的小徽章。",
+    "look": "照片保持原样，设计部分保留主体最好认的样子，只加一个小动作、一个小元素或一点关系变化，让熟悉的东西多出一层意思，比如一个双关或一句没说出口的玩笑。造型简洁，形状少、比例清楚，带一点手工的不完美。材质按主题只选一种，刺绣、布、纸、版画或陶土，全图统一。颜色克制，以一个主色为主。符号小，四周大量留白；文字最多一个短词、一行微型注释或一个艺术编号。",
+    "traits": ["概念徽章", "语义反差", "少量改写", "统一材质", "极端留白"],
+    "good": [
+      "大家都熟悉、容易被重新解读的物件：一个灯泡、一把雨伞、一只鞋、一根香蕉",
+      "带一个明确动作或关系的照片：浇花的人、咬着飞盘的狗、叠在一起的杯子",
+      "想做成限定周边、刺绣贴、展览小标或品牌彩蛋图案的照片"
+    ],
+    "poor": [
+      "主体不明确或太多的照片，找不到可以改写的那一个点",
+      "想把一整段故事或多个情节都放进去的需求",
+      "想要吉祥物、卡通贴纸或满版装饰的效果"
+    ]
+  },
+  "en": {
+    "name": "Concept Mini Mark",
+    "tagline": "Keeps your photo and turns the subject into a small emblem changed in just one place, with a twist you see on second look.",
+    "look": "The photo stays as it is. The design keeps the subject's most recognisable form and adds just one small action, element or change of relationship, so the familiar thing gains a second meaning, like a pun or an unspoken joke. Shapes are clean and few, proportions clear, with a little handmade imperfection. One material is chosen for the theme, such as embroidery, fabric, paper, print or clay, and used throughout. Colour is restrained and led by one main hue. The symbol is small in plenty of whitespace; text is at most a short word, one tiny note or an art number.",
+    "traits": ["Conceptual emblem", "Semantic twist", "Minimal change", "Single material", "Extreme whitespace"],
+    "good": [
+      "Familiar objects that invite a new reading: a light bulb, an umbrella, a shoe, a banana",
+      "Photos with one clear action or relationship: someone watering flowers, a dog holding a frisbee, stacked cups",
+      "Photos you want as limited merchandise, an embroidered patch, an exhibition tag or a hidden brand motif"
+    ],
+    "poor": [
+      "Photos with no clear subject or too many, leaving no single point to twist",
+      "Requests to fit a whole story or several events into one mark",
+      "Wanting a mascot, a cartoon sticker or all-over decoration"
+    ]
+  },
+  "ja": {
+    "name": "コンセプトミニマーク",
+    "tagline": "写真はそのままに、主役を一か所だけ変えて、二度目に見ると別の意味が見える小さなバッジにします。",
+    "look": "写真はそのまま残し、デザイン側は主役のいちばんわかりやすい姿を保ったまま、小さな動作、小さな要素、あるいは関係のずれをひとつだけ加えます。見慣れたものにもう一つの意味が生まれ、だじゃれや口に出さない冗談のように働きます。形はすっきりと少なく、比率は明快で、手仕事らしい不完全さが少し残ります。素材はテーマに合わせて刺繍、布、紙、版画、陶土などから一つだけ選び、全体で統一します。色は控えめで、メインの一色が中心です。シンボルは小さく、余白はたっぷり。文字はあっても短い一語、小さな注記、作品番号程度です。",
+    "traits": ["コンセプトのバッジ", "意味のずらし", "最小限の改変", "素材の統一", "極端な余白"],
+    "good": [
+      "誰もが知っていて読み替えやすい物：電球、傘、靴、バナナ",
+      "動作や関係がひとつはっきりした写真：花に水をやる人、フリスビーをくわえた犬、重ねたカップ",
+      "限定グッズ、刺繍ワッペン、展示の小さなタグ、ブランドの隠し模様にしたい写真"
+    ],
+    "poor": [
+      "主役がはっきりしない、または多すぎる写真（ずらすべき一点が見つかりません）",
+      "一連の物語や複数の出来事をまとめて入れたい場合",
+      "マスコット、キャラクターステッカー、全面の装飾を求める場合"
+    ]
+  },
+  "ko": {
+    "name": "콘셉트 미니 마크",
+    "tagline": "원래 사진은 그대로 두고, 주인공을 딱 한 곳만 바꿔 두 번째 볼 때 새 뜻이 보이는 작은 배지로 만듭니다.",
+    "look": "사진은 그대로 두고, 디자인 쪽은 주인공의 가장 알아보기 쉬운 모습을 지키면서 작은 동작, 작은 요소, 혹은 관계의 변화 하나만 더합니다. 익숙한 대상에 두 번째 의미가 생겨 말장난이나 말하지 않은 농담처럼 읽힙니다. 형태는 간결하고 가짓수가 적으며 비율이 분명하고, 손작업다운 불완전함이 조금 남습니다. 재료는 주제에 맞춰 자수, 천, 종이, 판화, 도자 흙 가운데 하나만 골라 전체를 통일합니다. 색은 절제되어 주색 하나가 중심입니다. 심벌은 작고 여백은 넉넉하며, 글자는 있어도 짧은 단어 하나, 작은 주석, 작품 번호 정도입니다.",
+    "traits": ["콘셉트 배지", "의미 비틀기", "최소한의 변형", "재료 통일", "극단적 여백"],
+    "good": [
+      "누구나 아는, 새롭게 읽기 쉬운 물건: 전구, 우산, 신발, 바나나",
+      "동작이나 관계가 하나 분명한 사진: 꽃에 물 주는 사람, 원반을 문 강아지, 포개 놓은 컵",
+      "한정판 굿즈, 자수 패치, 전시 태그, 브랜드의 숨은 무늬로 쓰고 싶은 사진"
+    ],
+    "poor": [
+      "주인공이 불분명하거나 너무 많은 사진(비틀 한 지점을 찾기 어렵습니다)",
+      "이야기 전체나 여러 사건을 한꺼번에 넣고 싶은 경우",
+      "마스코트, 캐릭터 스티커, 화면 가득한 장식을 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "علامة مفاهيمية صغيرة",
+    "tagline": "يحتفظ بصورتك ويحوّل عنصرها إلى شارة صغيرة لا يتغير فيها إلا شيء واحد، فيظهر معنى جديد عند النظرة الثانية.",
+    "look": "تبقى الصورة كما هي، ويحتفظ التصميم بأوضح هيئة للعنصر ثم يضيف حركة صغيرة واحدة أو عنصراً صغيراً أو تغييراً في العلاقة، فيكتسب الشيء المألوف معنى ثانياً كالتورية أو النكتة غير المعلنة. الأشكال نظيفة وقليلة والنِّسب واضحة، مع شيء من عدم الكمال اليدوي. تُختار مادة واحدة تناسب الموضوع، كالتطريز أو القماش أو الورق أو الطباعة أو الطين، وتُستعمل في كل التصميم. الألوان مقتصدة يقودها لون رئيسي واحد. الرمز صغير في فراغ واسع، والنص في أقصى حد كلمة قصيرة أو ملاحظة صغيرة أو رقم فني.",
+    "traits": ["شارة مفاهيمية", "مفارقة في المعنى", "تعديل طفيف", "مادة واحدة", "فراغ شديد"],
+    "good": [
+      "أشياء مألوفة يسهل أن تُقرأ قراءة جديدة: مصباح كهربائي، مظلة، حذاء، موزة",
+      "صور فيها حركة أو علاقة واحدة واضحة: شخص يسقي الزهور، كلب يمسك قرصاً طائراً، أكواب متراصة",
+      "صور تريدها لمنتجات محدودة أو رقعة مطرزة أو بطاقة معرض أو نقش خفي لعلامة تجارية"
+    ],
+    "poor": [
+      "صور بلا عنصر واضح أو بعناصر كثيرة، فلا توجد نقطة واحدة يُبنى عليها التحوير",
+      "الرغبة في وضع قصة كاملة أو عدة أحداث في علامة واحدة",
+      "طلب تميمة كرتونية أو ملصق كرتوني أو زخرفة تملأ المساحة"
+    ]
+  }
+}
