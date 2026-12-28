@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 309｜Concept Mini Mark: keeps the photo and turns its subject into one small conceptual emblem with a visual pun — the most recognisable shape is kept almost unchanged, then one small action, element or relationship is added so the familiar thing gains a new meaning on second look. Clean outlines, few shapes, clear proportions, slight handmade imperfection, and one consistent tactile material chosen for the theme (embroidery, fabric, paper, print or clay); a restrained palette with one main colour from the photo, wide whitespace, and at most a short word, tiny note or art number in a small modern editorial type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-309 or asks for a witty conceptual logo, visual pun emblem or minimal clever mark from a photo.",
-  "short_description": "概念小标：把照片主体收成一枚只改一处、带视觉双关和语义反差的概念小徽章",
+  "short_description": "添一笔徽标·视觉双关·瓷碗底款：把照片主体收成一枚只改一处、带视觉双关和语义反差的概念小徽章",
   "zh-CN": {
-    "name": "概念小标",
+    "name": "添一笔徽标·视觉双关·瓷碗底款",
+    "old_name": "概念小标",
+    "open": "米白粗纸正中印着一枚斑驳小徽标，底下排着几行短字。样子还是原图里的，只多添了一笔。",
+    "points": [
+      {
+        "title": "一圈环就换了身份",
+        "text": "雾蒙蒙的麦田那张，土黄色印了一根斜麦穗。麦穗中下部斜套着一道细椭圆环。就凭这道行星轨道，地里的庄稼变成了一颗带环的星球。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "石屋顶歪出了一缕烟",
+        "text": "花园石屋那张，冷烟囱上凭空飘出一缕弯烟。墨绿石屋的尖顶和窗格都直直的，偏偏这缕烟歪出轮廓。多了这点出格，静悄悄的房子倒像里头烧着火。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "想做视觉双关，先问它还像什么。茶壶像大象，就把壶嘴画成鼻子；只改这一处，别的照旧。认出茶壶是第一眼，看见大象是第二眼，一枚小徽标就让人看了两回。",
+    "trick_prompt": "粗纹素纸中央印极简标志，提取原图核心轮廓，只添一处反差小元素；有限色盘带手工斑驳感，大片留白，下方配短词。",
+    "when": "照片里有好认的轮廓时都能用。比如一片麦田、一座石屋，或挥杆的人。",
     "tagline": "保留原照片，把主体收成一枚只动一处、第二眼才看出新意思的小徽章。",
     "look": "照片保持原样，设计部分保留主体最好认的样子，只加一个小动作、一个小元素或一点关系变化，让熟悉的东西多出一层意思，比如一个双关或一句没说出口的玩笑。造型简洁，形状少、比例清楚，带一点手工的不完美。材质按主题只选一种，刺绣、布、纸、版画或陶土，全图统一。颜色克制，以一个主色为主。符号小，四周大量留白；文字最多一个短词、一行微型注释或一个艺术编号。",
     "traits": ["概念徽章", "语义反差", "少量改写", "统一材质", "极端留白"],
