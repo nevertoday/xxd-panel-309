@@ -1,6 +1,6 @@
 Turn each photo I upload into a separate, standalone high-end design poster. Do not combine multiple photos into a collage; output each photo individually. Use a 3:4 vertical composition overall, following a top-and-bottom two-tier logic: the upper half is real photography, and the lower half is a conceptual visual symbol distilled from the subject's symbolic form.
 
-The upper half preserves the original photo, keeping the subject's structure, authentic texture, natural light and shadow, and original colour atmosphere, applying only subtle, high-end colour grading to give it the quality and feel of art photography and an independent publication. To fit the frame, the sky, ground, or surrounding background may be naturally extended, but the subject must not be stretched, distorted, or altered.
+The upper half preserves the original photo, keeping the subject's structure, authentic texture, natural light and shadow, and original colour mood, applying only subtle, high-end colour grading to give it the quality and feel of art photography and an independent publication. To fit the frame, the sky, ground, or surrounding background may be naturally extended, but the subject must not be stretched, distorted, or altered.
 
 The lower half extracts the most recognisable **subject, silhouette, structure, pose, and core meaning** from the photo; do not copy the complete object, but instead compress it into a highly recognisable **small conceptual symbol / mini logo / emblem**.
 
