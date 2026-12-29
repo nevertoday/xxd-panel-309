@@ -1,34 +1,34 @@
-请将我上传的每一张照片分别制作成一张独立的高级设计海报，不多图拼接，每张照片单独输出。整体采用3:4竖版构图，延续上下双层逻辑：上半部分为真实摄影，下半部分为基于主体符号提炼的概念化视觉符号。
+Turn each photo I upload into a separate, standalone high-end design poster. Do not combine multiple photos into a collage; output each photo individually. Use a 3:4 vertical composition overall, following a top-and-bottom two-tier logic: the upper half is real photography, and the lower half is a conceptual visual symbol distilled from the subject's symbolic form.
 
-上半部分保留原始照片，保持主体结构、真实质感、自然光影和原有色彩氛围，仅进行轻微高级调色，使其具有艺术摄影和独立出版物质感。为适配画幅，可以自然扩展天空、地面或环境背景，但不得拉伸、扭曲或改变主体。
+The upper half preserves the original photo, keeping the subject's structure, authentic texture, natural light and shadow, and original colour atmosphere, applying only subtle, high-end colour grading to give it the quality and feel of art photography and an independent publication. To fit the frame, the sky, ground, or surrounding background may be naturally extended, but the subject must not be stretched, distorted, or altered.
 
-下半部分提取照片中最具识别性的**主体、轮廓、结构、姿态与核心语义**，不要复制完整对象，而是将其压缩为一个具有高度识别性的**概念化小型符号 / mini logo / emblem**。
+The lower half extracts the most recognisable **subject, silhouette, structure, pose, and core meaning** from the photo; do not copy the complete object, but instead compress it into a highly recognisable **small conceptual symbol / mini logo / emblem**.
 
-通过 **iconic symbol、détournement、literal reinterpretation、visual pun** 的方式，将主体原本的身份重新解读。保留最核心的视觉记忆点，只进行极少量改变，通过一个小动作、小元素或小场景关系制造语义反差，让熟悉对象产生新的含义。
+Reinterpret the subject's original identity through **iconic symbols, détournement, literal reinterpretation, and visual puns**. Retain the core memorable visual feature, make only minimal changes, and create a semantic contrast through a small action, a small element, or a relationship within a small scene, so that a familiar object takes on a new meaning.
 
-不要设计复杂插画，不要讲完整故事。只保留一个核心符号、一处巧妙变化和一个隐藏叙事，让观者第一眼识别，第二眼产生联想。
+Do not design a complex illustration, and do not tell a complete story. Keep only one core symbol, one clever twist, and one hidden narrative, so the viewer recognises it at first glance and forms an association on a second look.
 
-造型采用：
-**minimal conceptual logo、editorial symbol design、modern emblem illustration**
+For the form, use:
+**minimal conceptual logo, editorial symbol design, modern emblem illustration**
 
-使用简洁轮廓、有限形状、清晰比例和克制细节。主体可以略带手工感、轻微不完美和独特性，像高级品牌标志、艺术家徽章或时尚品牌限定图案，而不是普通卡通图标。
+Use simple silhouettes, a limited number of shapes, clear proportions, and restrained detail. The subject may carry a slight handmade feel, subtle imperfections, and individuality, resembling a high-end brand mark, an artist's badge, or a limited-edition fashion-brand motif, rather than an ordinary cartoon icon.
 
-构图保持大量留白。小符号作为视觉中心存在于干净空间中，可居中、偏移或局部裁切，通过尺度关系制造高级感。不要加入多个元素，不要堆叠装饰，让一个小小符号承载完整概念。
+Keep generous whitespace in the composition. The small symbol sits as the visual centre within a clean space; it may be centred, off-centre, or partially cropped, creating a high-end feel through scale relationships. Do not add multiple elements and do not stack decorations; let a single small symbol carry the complete concept.
 
-材质可根据主题加入适度触觉语言，例如刺绣、织物、纸张、版画、陶土、手工印刷等，但保持材料统一，让新增元素像原本属于这个符号世界。保留轻微手工误差、纹理和不完美感。
+Depending on the theme, the material may incorporate tactile qualities in moderation, such as embroidery, fabric, paper, printmaking, clay, or hand printing, while remaining consistent so that any added element looks as if it naturally belongs to the world of this symbol. Preserve slight handmade irregularities, texture, and imperfections.
 
-配色从原图中提取最具辨识度的颜色重新调制，转化为高级品牌视觉中的有限色盘。保持颜色克制、统一、有记忆点，可使用一个主色搭配少量辅助色，通过色彩强化符号识别，而不是追求丰富。
+For the colour palette, extract the most recognisable colours from the original image and rework them into a limited colour palette suited to high-end brand visuals. Keep the colours restrained, unified, and memorable; you may use one main colour paired with a small number of supporting colours, using colour to strengthen the recognisability of the symbol rather than aiming for a wide variety of colours.
 
-文字极少介入，可根据主体概念加入一个短词、微型注释或艺术编号。文字不是说明，而像品牌档案、艺术展签或设计手册中的隐藏信息。使用小型、克制、具有现代编辑感的字体。
+Keep text to a minimum; depending on the subject's concept, you may add a short phrase, a tiny annotation, or an artwork number. The text is not an explanation, but reads like hidden information from a brand archive, an art exhibition label, or a design manual. Use a small, restrained typeface with a modern editorial feel.
 
-整体气质：
-**iconic symbol × conceptual humor × visual pun × minimal intervention × sophisticated silliness**
+Overall tone:
+**iconic symbol × conceptual humour × visual pun × minimal intervention × sophisticated silliness**
 
-像一个被重新解释的小型文化符号：
-熟悉，但陌生；
-简单，但有故事；
-幽默，但克制。
+Like a small reinterpreted cultural symbol:
+Familiar, yet unfamiliar;
+Simple, yet with a story;
+Humorous, yet restrained.
 
-最终效果不是创造一个漂亮插画，而是提炼一个值得被记住的小小视觉符号。
+The final result is not a pretty illustration, but a small, distilled visual symbol worth remembering.
 
-避免复杂场景、完整叙事、普通Logo设计、商业吉祥物、卡通感、廉价贴纸感、过度装饰和模板化图标。
+Avoid complex scenes, complete narratives, ordinary logo design, commercial mascots, a cartoon feel, a cheap sticker feel, excessive decoration, and templated icons.
