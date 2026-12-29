@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 309｜Concept Mini Mark
+# XXD Panel 309｜One-Twist Emblem · Visual Pun · Porcelain Maker's Mark
 
 **Keeps your photo and turns the subject into a small emblem changed in just one place, with a twist you see on second look.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Centred on rough off-white paper sits a small, mottled emblem with a few short lines of text below. It keeps the shape from the original photo and just adds one extra stroke.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-01.png" alt="One ring flips its identity"><br><strong>One ring flips its identity</strong><br>In the misty wheat field piece, a tilted ear of wheat is printed in earthy ocher. A thin oval ring slants around its lower middle. With just that orbital ring, a single stalk from the field turns into a ringed planet.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-03.png" alt="Smoke curling from the cottage chimney"><br><strong>Smoke curling from the cottage chimney</strong><br>In the piece showing the stone cottage in a garden, a curved wisp of smoke drifts out of nowhere from a cold chimney. The dark green house keeps its peaked roof and window panes strictly straight, yet this curl breaks right out of the outline. That small break from the rules makes a quiet house feel like there's a fire going inside.</td>
+  </tr>
+</table>
+
+**Steal this trick:** To build a visual pun, first ask what else the subject looks like. A teapot looks a bit like an elephant, so turn the spout into a trunk and leave everything else alone. People spot the teapot at first glance and catch the elephant on the second, so one tiny emblem earns a double take.
+
+Copy this line:
+
+> Minimal emblem printed at the centre of rough plain paper, extracted from the core silhouette of the original photo, adding just one small contrasting element; limited colour palette with a handmade mottled texture, generous whitespace, a short phrase underneath.
+
+**When to use it:** Works whenever a photo has a recognisable silhouette. Think a wheat field, a stone cottage, or a person swinging a club.
+
+**Formerly:** Concept Mini Mark<br>**Keywords:** Conceptual emblem · Semantic twist · Minimal change · Single material · Extreme whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 309 prompt.
 
-- **What it looks like:** The photo stays as it is. The design keeps the subject's most recognisable form and adds just one small action, element or change of relationship, so the familiar thing gains a second meaning, like a pun or an unspoken joke. Shapes are clean and few, proportions clear, with a little handmade imperfection. One material is chosen for the theme, such as embroidery, fabric, paper, print or clay, and used throughout. Colour is restrained and led by one main hue. The symbol is small in plenty of whitespace; text is at most a short word, one tiny note or an art number.
-- **Keywords:** Conceptual emblem · Semantic twist · Minimal change · Single material · Extreme whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
